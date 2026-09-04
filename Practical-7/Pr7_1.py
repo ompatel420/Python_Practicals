@@ -1,0 +1,6 @@
+f = open("file1.txt", "r")
+data = f.read()
+words = data.split()
+max_word = max(words, key=len)
+print("Longest word:", max_word)
+f.close()
